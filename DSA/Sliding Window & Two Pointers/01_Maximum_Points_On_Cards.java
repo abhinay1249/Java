@@ -24,7 +24,10 @@ class Main {
     public static void main(String[] args) {
 
         int[] cardScore = {5, 4, 1, 8, 7, 1, 3};
+        int k = 3;
         
-        
+        int result = maximumPointsOnCards(cardScore, k);
+
+        System.out.println(result);
     }
 }
