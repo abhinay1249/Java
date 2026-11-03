@@ -18,3 +18,13 @@
 // In second step we will choose the card from beginning again with score of 4.
 // In third step we will choose the card from end with score of 3. The total score is 5 + 4 + 3 => 12
 
+class Main {
+
+    
+    public static void main(String[] args) {
+
+        int[] cardScore = {5, 4, 1, 8, 7, 1, 3};
+        
+        
+    }
+}
