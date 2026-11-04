@@ -36,7 +36,7 @@ class Main {
             int maxSum = leftSum;
 
             for(int index = leftIdx ; index >= 0 ; index--){                    // T.C = O(K) + O(K), S.C = O(1)
-                leftSum -= cardScore[leftIdx];
+                leftSum -= cardScore[index];
                 rightSum += cardScore[rightIdx];
                 rightSum -= 1;
 
