@@ -20,6 +20,17 @@
 
 class Main {
 
+    public static int maximumPointsOnCards(int[] cardScore, int k){
+
+        int length = cardScore.length;
+
+        int leftSum = 0;
+        int leftIdx = k-1, rightIdx = length - 1;
+
+        for(int index = 0 ; index)
+
+    }
+
     
     public static void main(String[] args) {
 
