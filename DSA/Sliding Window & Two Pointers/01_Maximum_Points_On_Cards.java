@@ -55,5 +55,6 @@ class Main {
         int result = maximumPointsOnCards(cardScore, k);
 
         System.out.println(result);
+        
     }
 }
