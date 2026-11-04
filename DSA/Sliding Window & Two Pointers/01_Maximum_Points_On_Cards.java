@@ -24,13 +24,26 @@ class Main {
 
         int length = cardScore.length;
 
-        int leftSum = 0;
+        int leftSum = 0, rightSum = 0;
         int leftIdx = k-1, rightIdx = length - 1;
 
-        for(int index = 0 ; index)
+        for(int index = 0 ; index < k ; index++){
+            leftSum += cardScore[index];
+        }
+
+        int maxSum = leftSum;
+
+        for(int index = leftIdx ; index >= 0 ; index--){
+            leftSum -= cardScore[leftIdx];
+            rightSum += cardScore[rightIdx];
+            rightSum -= 1;
+
+            maxSum = Math.max(maxSum, leftSum + rightSum);
+        }
+
+        return maxSum;
 
     }
-
     
     public static void main(String[] args) {
 
