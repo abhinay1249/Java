@@ -20,30 +20,32 @@
 
 class Main {
 
-    public static int maximumPointsOnCards(int[] cardScore, int k){
+    // ================================ Optimal Approach ===================================
 
-        int length = cardScore.length;
+        public static int maximumPointsOnCards(int[] cardScore, int k){
 
-        int leftSum = 0, rightSum = 0;
-        int leftIdx = k-1, rightIdx = length - 1;
+            int length = cardScore.length;
 
-        for(int index = 0 ; index < k ; index++){
-            leftSum += cardScore[index];
+            int leftSum = 0, rightSum = 0;
+            int leftIdx = k-1, rightIdx = length - 1;
+
+            for(int index = 0 ; index < k ; index++){
+                leftSum += cardScore[index];
+            }
+
+            int maxSum = leftSum;
+
+            for(int index = leftIdx ; index >= 0 ; index--){
+                leftSum -= cardScore[leftIdx];
+                rightSum += cardScore[rightIdx];
+                rightSum -= 1;
+
+                maxSum = Math.max(maxSum, leftSum + rightSum);
+            }
+
+            return maxSum;
+
         }
-
-        int maxSum = leftSum;
-
-        for(int index = leftIdx ; index >= 0 ; index--){
-            leftSum -= cardScore[leftIdx];
-            rightSum += cardScore[rightIdx];
-            rightSum -= 1;
-
-            maxSum = Math.max(maxSum, leftSum + rightSum);
-        }
-
-        return maxSum;
-
-    }
     
     public static void main(String[] args) {
 
