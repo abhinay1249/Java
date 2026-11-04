@@ -35,7 +35,7 @@ class Main {
 
             int maxSum = leftSum;
 
-            for(int index = leftIdx ; index >= 0 ; index--){
+            for(int index = leftIdx ; index >= 0 ; index--){                    // T.C = O(K) + O(K), S.C = O(1)
                 leftSum -= cardScore[leftIdx];
                 rightSum += cardScore[rightIdx];
                 rightSum -= 1;
@@ -55,6 +55,6 @@ class Main {
         int result = maximumPointsOnCards(cardScore, k);
 
         System.out.println(result);
-        
+
     }
 }
