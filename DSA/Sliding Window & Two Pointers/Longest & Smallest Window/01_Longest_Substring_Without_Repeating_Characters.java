@@ -14,29 +14,31 @@
 
 class Main {
 
-    public static int longestSubstring(String str){
+    // =================================== Brute Force Approach ==================================
 
-        int maxLength = 0;
+        public static int longestSubstring(String str){
 
-        StringBuilder sb = new StringBuilder(str);
+            int maxLength = 0;
 
-        for(int index_1 = 0 ; index_1 < str.length() ; index_1++){
-            int[] hashCharacters = new int[256];
+            StringBuilder sb = new StringBuilder(str);
 
-            for(int index_2 = index_1 ; index_2 < s.length() ; index_2++){
-                
-                if(hashCharacters[sb.charAt(index_2)] == 1){
-                    break;
+            for(int index_1 = 0 ; index_1 < str.length() ; index_1++){
+                int[] hashCharacters = new int[256];
+
+                for(int index_2 = index_1 ; index_2 < s.length() ; index_2++){
+
+                    if(hashCharacters[sb.charAt(index_2)] == 1){
+                        break;
+                    }
+
+                    maxLength = Math.max(maxLength, index_2 - index_1 + 1);
+                    hashCharacters[sb.charAt(index_2)] = 1;
+
                 }
+            }  
 
-                maxLength = Math.max(maxLength, index_2 - index_1 + 1);
-                hashCharacters[sb.charAt(index_2)] = 1;
-
-            }
-        }  
-
-        return maxLength;
-    }
+            return maxLength;
+        }
 
     public static void main(String[] args) {
         
