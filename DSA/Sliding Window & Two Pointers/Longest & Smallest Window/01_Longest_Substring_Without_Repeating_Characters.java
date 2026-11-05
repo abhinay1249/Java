@@ -14,7 +14,7 @@
 
 class Main {
 
-    // =================================== Brute Force Approach ==================================
+    // ================================= Brute Force Approach ==================================
 
         public static int longestSubstring(String str){
 
@@ -25,9 +25,9 @@ class Main {
             for(int index_1 = 0 ; index_1 < str.length() ; index_1++){
                 int[] hashCharacters = new int[256];
 
-                for(int index_2 = index_1 ; index_2 < s.length() ; index_2++){
+                for(int index_2 = index_1 ; index_2 < str.length() ; index_2++){
 
-                    if(hashCharacters[sb.charAt(index_2)] == 1){
+                    if(hashCharacters[sb.charAt(index_2)] == 1){                               // T.C = O(N * N), S.C = O(256)
                         break;
                     }
 
