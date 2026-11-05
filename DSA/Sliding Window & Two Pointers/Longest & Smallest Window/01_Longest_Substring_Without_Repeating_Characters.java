@@ -11,3 +11,14 @@
 // Input : S = "aaabbbccc"
 // Output : 2
 // Explanation : The answers are "ab" , "bc". Both have maximum length 2.
+
+class Main {
+
+    public static int longestSubstring(String str){
+        
+    }
+
+    public static void main(String[] args) {
+        String str = "aaabbbccc";    
+    }
+}
