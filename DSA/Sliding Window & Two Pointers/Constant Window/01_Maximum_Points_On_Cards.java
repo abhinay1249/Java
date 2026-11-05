@@ -38,7 +38,7 @@ class Main {
             for(int index = leftIdx ; index >= 0 ; index--){                    // T.C = O(K) + O(K), S.C = O(1)
                 leftSum -= cardScore[index];
                 rightSum += cardScore[rightIdx];
-                rightSum -= 1;
+                rightIdx -= 1;
 
                 maxSum = Math.max(maxSum, leftSum + rightSum);
             }
