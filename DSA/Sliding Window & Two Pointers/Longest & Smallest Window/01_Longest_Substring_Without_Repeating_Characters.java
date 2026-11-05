@@ -40,6 +40,8 @@ class Main {
             return maxLength;
         }
 
+    // =============================== Better Approach ==========================================
+
     public static void main(String[] args) {
         
         String str = "aaabbbccc";
